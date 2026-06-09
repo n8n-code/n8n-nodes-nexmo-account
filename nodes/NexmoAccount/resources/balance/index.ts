@@ -61,7 +61,7 @@ export const balanceDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "api_key",
 			"required": true,
 			"description": "Your Vonage API key. You can find this in the [dashboard](https://dashboard.nexmo.com)",
@@ -87,7 +87,7 @@ export const balanceDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Secret",
+			"displayName": "API Secret",
 			"name": "api_secret",
 			"required": true,
 			"description": "Your Vonage API secret. You can find this in the [dashboard](https://dashboard.nexmo.com)",
@@ -132,7 +132,7 @@ export const balanceDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "api_key",
 			"required": true,
 			"description": "Your Vonage API key. You can find this in the [dashboard](https://dashboard.nexmo.com)",
@@ -158,7 +158,7 @@ export const balanceDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Secret",
+			"displayName": "API Secret",
 			"name": "api_secret",
 			"required": true,
 			"description": "Your Vonage API secret. You can find this in the [dashboard](https://dashboard.nexmo.com)",

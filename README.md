@@ -53,11 +53,31 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Balance | Get account balance, Post top up account balance |
-| Configuration | Post register an email sender, Post change account settings |
-| Secret Management | Get retrieve api secrets, Post create api secret, Delete revoke an api secret, Get retrieve one api secret |
+<details>
+<summary><b>Balance</b> (2 operations)</summary>
+
+- Get Account Balance
+- Post Top Up Account Balance
+
+</details>
+
+<details>
+<summary><b>Configuration</b> (2 operations)</summary>
+
+- Post Register an email sender
+- Post Change Account Settings
+
+</details>
+
+<details>
+<summary><b>Secret Management</b> (4 operations)</summary>
+
+- Get Retrieve API Secrets
+- Post Create API Secret
+- Delete Revoke an API Secret
+- Get Retrieve one API Secret
+
+</details>
 
 ---
 

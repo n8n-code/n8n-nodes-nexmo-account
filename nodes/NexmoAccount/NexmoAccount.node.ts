@@ -5,14 +5,14 @@ import { secretManagementDescription } from './resources/secret-management';
 
 export class NexmoAccount implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'nexmo-account',
+		displayName: 'Nexmo Account',
 		name: 'N8nDevNexmoAccount',
 		icon: { light: 'file:./nexmo-account.svg', dark: 'file:./nexmo-account.dark.svg' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'Enables users to manage their Vonage API Account by programmable means. More information is available here:',
-		defaults: { name: 'nexmo-account' },
+		defaults: { name: 'Nexmo Account' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

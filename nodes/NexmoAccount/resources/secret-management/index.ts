@@ -85,7 +85,7 @@ export const secretManagementDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "api_key",
 			"required": true,
 			"description": "The API key to manage secrets for",
@@ -147,7 +147,7 @@ export const secretManagementDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "api_key",
 			"required": true,
 			"description": "The API key to manage secrets for",
@@ -235,7 +235,7 @@ export const secretManagementDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "api_key",
 			"required": true,
 			"description": "The API key to manage secrets for",
@@ -253,7 +253,7 @@ export const secretManagementDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Secret Id",
+			"displayName": "Secret ID",
 			"name": "secret_id",
 			"required": true,
 			"description": "ID of the API Secret",
@@ -315,7 +315,7 @@ export const secretManagementDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "api_key",
 			"required": true,
 			"description": "The API key to manage secrets for",
@@ -333,7 +333,7 @@ export const secretManagementDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Secret Id",
+			"displayName": "Secret ID",
 			"name": "secret_id",
 			"required": true,
 			"description": "ID of the API Secret",
